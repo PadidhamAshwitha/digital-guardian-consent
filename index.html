@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Guardian Authorization System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Digital Guardian Authorization System</h1>
+        <p>Remote Medical Consent Platform</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Patient Details</h2>
+            <p><strong>Patient Name:</strong> Rahul Kumar</p>
+            <p><strong>Procedure:</strong> Emergency Surgery</p>
+            <p><strong>Hospital:</strong> City Care Hospital</p>
+        </section>
+        <section class="card">
+            <h2>Guardian Verification</h2>
+
+            <label>Email / Mobile</label>
+            <input type="text" placeholder="Enter Email or Mobile">
+
+            <button onclick="sendOTP()">Send OTP</button>
+
+            <label>Enter OTP</label>
+            <input type="text" placeholder="Enter OTP">
+            <button onclick="verifyOTP()">Verify OTP</button>
+        </section>
+        <section class="card">
+            <h2>Consent Decision</h2>
+            <button class="approve" onclick="approveConsent()">Approve Consent</button>
+            <button class="deny" onclick="denyConsent()">Deny Consent</button>
+        </section>
+        <section class="card status" id="statusBox">
+            <h2>Status</h2>
+            <p>No action taken yet.</p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Digital Guardian Authorization System</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
